@@ -1,0 +1,5 @@
+# WebGIS Python Data Processing Module
+
+pandas>=2.0.0
+geopandas>=0.14.0
+numpy>=1.24.0
